@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "framework": "nextjs",
+  "env": {
+    "WEBHOOK_URL": "https://webhook.site/token/74c65430-0c01-472e-b663-6d3bc2a3fae/requests?sorting=newest"
+  }
+}

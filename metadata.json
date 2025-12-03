@@ -1,0 +1,5 @@
+{
+  "name": "TikTok Ads Unified Dashboard",
+  "description": "A serverless dashboard integrating Webhook.site for tracking clicks and sales, with an ephemeral in-memory pixel event tracker.",
+  "requestFramePermissions": []
+}
